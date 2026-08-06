@@ -1,0 +1,12 @@
+{
+  "name": "zig-cloudflare-worker",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "cf-typegen": "wrangler types"
+  },
+  "devDependencies": {
+    "wrangler": "latest",
+    "typescript": "^5"
+  }
+}

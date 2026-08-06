@@ -1,0 +1,23 @@
+.{
+    .name = .zig_cloudflare_worker,
+    .version = "0.0.0",
+    .fingerprint = 0x2abfeada120a7fb7, // Changing this has security and trust implications.
+    .dependencies = .{},
+    .paths = .{
+        // Zig build system
+        "build.zig",
+        "build.zig.zon",
+
+        // Zig and Worker source
+        "zig",
+        "src",
+
+        // TypeScript
+        "package.json",
+        "bun.lock",
+        "tsconfig.json",
+
+        // Wrangler
+        "wrangler.jsonc",
+    },
+}
